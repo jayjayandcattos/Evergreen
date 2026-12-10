@@ -13,10 +13,17 @@ vendor/
 
 # ---------------------------------------------------------------------------
 # Runtime uploads - user-submitted documents and ID scans live here.
-# The application recreates this folder on first upload.
+# The application recreates these folders on first upload.
 # ---------------------------------------------------------------------------
 LoanSubsystem/uploads/*
 !LoanSubsystem/uploads/.gitkeep
+
+bank-system/Basic-operation/uploads/**
+!bank-system/Basic-operation/uploads/
+!bank-system/Basic-operation/uploads/id_images/
+!bank-system/Basic-operation/uploads/id_images/.gitkeep
+
+bank-system/evergreen-marketing/uploads/
 
 # ---------------------------------------------------------------------------
 # Secrets / local configuration
