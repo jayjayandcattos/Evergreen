@@ -79,9 +79,9 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `first_name`, `middle_name`, `last_name`, `address`, `city_province`, `email`, `contact_number`, `birthday`, `password`, `verification_code`, `bank_id`, `total_points`, `created_at`, `is_verified`) VALUES
-(13, 'Aaron', 'Cadorna', 'Pagente', '#42 COA KATABI NI MARCOS', 'Metro Manigga', 'aaronpagente19@gmail.com', '09611021573', '2005-02-21', '$2y$10$NAdL0TfJdjaMDjsdUtc2sunroa8tR7JPTYXJ6YyX2mMu84LQj8t.C', '279537', '6734', 10.00, '2025-10-26 09:51:16', 1),
-(23, 'Johsua', 'Agustin', 'Nambio', '#42 TAGADYANLANG', 'Metro Manigga', 'nambio.johsua.agustin@gmail.com', '09611021573', '2004-10-01', '$2y$10$1DudcF0MoLamUZ/aIPqcyuQoAsChBZ0mGZSqDsxe1wrcC7NA8bKOS', '068214', '6968', 0.00, '2025-11-02 17:05:37', 1),
-(27, 'Johsua', 'Agustin', 'Nambio', '#66 Pasong Tamo QC', 'Metro Manila', 'karmaajoshh@gmail.com', '09611021573', '2010-10-10', '$2y$10$3lsDV5LkaNsXnn9lr.8kv.02F520vRYV8bS.bR3IUf/aCTFRWKC4y', '130315', '5697', 50.00, '2025-11-02 17:16:35', 1);
+(13, 'Aaron', 'Delgado', 'Mercado', '123 Sample Street', 'Metro Manila', 'aaron.mercado@example.com', '09170000001', '2005-02-21', '$2y$10$NAdL0TfJdjaMDjsdUtc2sunroa8tR7JPTYXJ6YyX2mMu84LQj8t.C', '279537', '6734', 10.00, '2025-10-26 09:51:16', 1),
+(23, 'Jose', 'Bautista', 'Salazar', '456 Sample Street', 'Metro Manila', 'jose.salazar@example.com', '09170000001', '2004-10-01', '$2y$10$1DudcF0MoLamUZ/aIPqcyuQoAsChBZ0mGZSqDsxe1wrcC7NA8bKOS', '068214', '6968', 0.00, '2025-11-02 17:05:37', 1),
+(27, 'Jose', 'Bautista', 'Salazar', '789 Sample Street, Quezon City', 'Metro Manila', 'jose.salazar2@example.com', '09170000001', '2010-10-10', '$2y$10$3lsDV5LkaNsXnn9lr.8kv.02F520vRYV8bS.bR3IUf/aCTFRWKC4y', '130315', '5697', 50.00, '2025-11-02 17:16:35', 1);
 
 -- --------------------------------------------------------
 

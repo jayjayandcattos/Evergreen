@@ -114,12 +114,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 $mail->isSMTP();
                 $mail->Host = 'smtp.gmail.com';
                 $mail->SMTPAuth = true;
-                $mail->Username = 'evrgrn.64@gmail.com'; // Your email
-                $mail->Password = 'dourhhbymvjejuct'; // Your App Password
+                $mail->Username = getenv('EVERGREEN_SMTP_USER') ?: ''; // Your email
+                $mail->Password = getenv('EVERGREEN_SMTP_PASSWORD') ?: ''; // Your App Password
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port = 587;
 
-                $mail->setFrom('evrgrn.64@gmail.com', 'Evergreen Banking');
+                $mail->setFrom(getenv('EVERGREEN_SMTP_USER') ?: 'no-reply@evergreen.example', 'Evergreen Banking');
                 $mail->addAddress($email, $first_name . ' ' . $last_name);
 
                 $mail->isHTML(true);
@@ -1565,7 +1565,7 @@ h1 {
                  <div class="wrap-tnc">
                    <h3 class="conditions-head">12. Contact Information</h3>
                    <p class="conditions-para">If you have questions, concerns, feedback, or require clarification regarding these Terms, you may contact us through the following channels:</p>
-                   <p class="conditions-para">Email: evrgrn.64@gmail.com</p>
+                   <p class="conditions-para">Email: support@evergreen.example</p>
                    <p class="conditions-para">Phone: (000) 000-0000</p>
                  </div>
                </div>

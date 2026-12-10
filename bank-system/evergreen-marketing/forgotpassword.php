@@ -62,13 +62,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     $mail->isSMTP();
                     $mail->Host       = 'smtp.gmail.com'; // Change to your SMTP host
                     $mail->SMTPAuth   = true;
-                    $mail->Username   = 'evrgrn.64@gmail.com'; // Your email
-                    $mail->Password   = 'dourhhbymvjejuct'; // Your app password
+                    $mail->Username   = getenv('EVERGREEN_SMTP_USER') ?: ''; // Your email
+                    $mail->Password   = getenv('EVERGREEN_SMTP_PASSWORD') ?: ''; // Your app password
                     $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                     $mail->Port       = 587;
                     
                     // Recipients
-                    $mail->setFrom('evrgrn.64@gmail.com', 'Evergreen Banking');
+                    $mail->setFrom(getenv('EVERGREEN_SMTP_USER') ?: 'no-reply@evergreen.example', 'Evergreen Banking');
                     $mail->addAddress($email, $row['first_name']);
                     
                     // Content
@@ -191,13 +191,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 $mail->isSMTP();
                 $mail->Host       = 'smtp.gmail.com';
                 $mail->SMTPAuth   = true;
-                $mail->Username   = 'evrgrn.64@gmail.com';
-                $mail->Password   = 'dourhhbymvjejuct';
+                $mail->Username   = getenv('EVERGREEN_SMTP_USER') ?: '';
+                $mail->Password   = getenv('EVERGREEN_SMTP_PASSWORD') ?: '';
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port       = 587;
                 
                 // Recipients
-                $mail->setFrom('evrgrn.64@gmail.com', 'Evergreen Banking');
+                $mail->setFrom(getenv('EVERGREEN_SMTP_USER') ?: 'no-reply@evergreen.example', 'Evergreen Banking');
                 $mail->addAddress($_SESSION['reset_email'], $row['first_name']);
                 
                 // Content

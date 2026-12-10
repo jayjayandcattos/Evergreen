@@ -178,8 +178,8 @@ function sendVerificationEmail($email, $code, $bank_id) {
         $mail->isSMTP();
         $mail->Host       = 'smtp.gmail.com';  // Gmail SMTP server
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'nova.markadrian.orsolon@gmail.com';  // Your Gmail address
-        $mail->Password   = 'cxwz sgmc qrvn brcq';      // Your Gmail App Password
+        $mail->Username   = getenv('EVERGREEN_SMTP_USER') ?: '';  // Your Gmail address
+        $mail->Password   = getenv('EVERGREEN_SMTP_PASSWORD') ?: '';      // Your Gmail App Password
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port       = 587;
         

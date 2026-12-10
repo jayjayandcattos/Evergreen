@@ -37,12 +37,12 @@ CREATE TABLE IF NOT EXISTS `bank_customers` (
 
 -- Import existing customer data
 INSERT INTO `bank_customers` (`customer_id`, `first_name`, `middle_name`, `last_name`, `address`, `city_province`, `email`, `contact_number`, `birthday`, `password`, `verification_code`, `bank_id`, `total_points`, `created_at`, `is_verified`, `referral_code`, `referred_by`, `referral_points_earned`) VALUES
-(13, 'Aaron', 'Cadorna', 'Pagente', '#42 COA KATABI NI MARCOS', 'Metro Manigga', 'aaronpagente19@gmail.com', '09611021573', '2005-02-21', '$2y$10$NAdL0TfJdjaMDjsdUtc2sunroa8tR7JPTYXJ6YyX2mMu84LQj8t.C', '279537', '6734', 10.00, '2025-10-26 09:51:16', 1, '5E9508', NULL, 0.00),
-(27, 'Johsua', 'Agustin', 'Nambio', '#66 Pasong Tamo QC', 'Metro Manila', 'karmaajoshh@gmail.com', '09611021573', '2010-10-10', '$2y$10$dyQYfe68PyEwqmwHf1YPcuFuddF6vkluuqjRUvRW8hb1WTqGFm6Iu', '130315', '5697', 4571.60, '2025-11-02 17:16:35', 1, 'AAB5DC', NULL, 0.00),
-(37, 'George', 'Wong', 'Wang', '#66 Pasong Tamo QC', 'Metro Manila', 'wonggeorge062@gmail.com', '09611021573', '2004-10-10', '$2y$10$P6/7atb0WwR7XfjLa8wGU.kh8cQxM3UhmuZjuw2Tfex5gXwwlt2wi', '713732', '4025', 30.00, '2025-11-12 13:01:42', 1, 'DFF881', NULL, 0.00),
-(39, 'Johsua', 'Agustin', 'Nambio', '#66 Pasong Tamo QC', 'Metro Manila', 'karmaajosh47@gmail.com', '09611021573', '2004-10-10', '$2y$10$2frBaf8kl.J6j8VbxKQH8eWxy9o6jmljLvNpgQ44bzorIYzCwa6JK', '073406', '5551', 60.00, '2025-11-15 15:21:45', 1, 'MCA580', NULL, 0.00),
-(40, 'Johsua', 'Agustin', 'Nambio', '#66 Pasong Tamo QC', 'Metro Manila', 'nambio.johsua.agustin@gmail.com', '09611021573', '2004-10-10', '$2y$10$eQnx9LLvYPMe0eUMLR9jUOiuhj7WbZkVaMHgUEPlVxB6iWL8bjgg6', '032247', '9057', 40.00, '2025-11-19 05:44:16', 1, 'WNH743', NULL, 0.00),
-(41, 'tite', 'tite', 'tite', '#41 KATABINIPINTO', 'Metro Manigga', 'flores.augosteras.gapasin@gmail.com', '09611021573', '2025-11-12', '$2y$10$ok/qNK1Zs9foFv/9cV/H7Op1sQHttF4TY.cVbZcqfreEUl3EKjvpy', '585547', '4821', 30.00, '2025-11-19 06:21:02', 1, 'JSS407', NULL, 0.00);
+(13, 'Aaron', 'Delgado', 'Mercado', '123 Sample Street', 'Metro Manila', 'aaron.mercado@example.com', '09170000001', '2005-02-21', '$2y$10$NAdL0TfJdjaMDjsdUtc2sunroa8tR7JPTYXJ6YyX2mMu84LQj8t.C', '279537', '6734', 10.00, '2025-10-26 09:51:16', 1, '5E9508', NULL, 0.00),
+(27, 'Jose', 'Bautista', 'Salazar', '789 Sample Street, Quezon City', 'Metro Manila', 'jose.salazar2@example.com', '09170000001', '2010-10-10', '$2y$10$dyQYfe68PyEwqmwHf1YPcuFuddF6vkluuqjRUvRW8hb1WTqGFm6Iu', '130315', '5697', 4571.60, '2025-11-02 17:16:35', 1, 'AAB5DC', NULL, 0.00),
+(37, 'George', 'Cruz', 'Reyes', '789 Sample Street, Quezon City', 'Metro Manila', 'client.four@example.com', '09170000001', '2004-10-10', '$2y$10$P6/7atb0WwR7XfjLa8wGU.kh8cQxM3UhmuZjuw2Tfex5gXwwlt2wi', '713732', '4025', 30.00, '2025-11-12 13:01:42', 1, 'DFF881', NULL, 0.00),
+(39, 'Jose', 'Bautista', 'Salazar', '789 Sample Street, Quezon City', 'Metro Manila', 'jose.salazar3@example.com', '09170000001', '2004-10-10', '$2y$10$2frBaf8kl.J6j8VbxKQH8eWxy9o6jmljLvNpgQ44bzorIYzCwa6JK', '073406', '5551', 60.00, '2025-11-15 15:21:45', 1, 'MCA580', NULL, 0.00),
+(40, 'Jose', 'Bautista', 'Salazar', '789 Sample Street, Quezon City', 'Metro Manila', 'jose.salazar@example.com', '09170000001', '2004-10-10', '$2y$10$eQnx9LLvYPMe0eUMLR9jUOiuhj7WbZkVaMHgUEPlVxB6iWL8bjgg6', '032247', '9057', 40.00, '2025-11-19 05:44:16', 1, 'WNH743', NULL, 0.00),
+(41, 'tite', 'tite', 'tite', '#41 KATABINIPINTO', 'Metro Manila', 'client.one@example.com', '09170000001', '2025-11-12', '$2y$10$ok/qNK1Zs9foFv/9cV/H7Op1sQHttF4TY.cVbZcqfreEUl3EKjvpy', '585547', '4821', 30.00, '2025-11-19 06:21:02', 1, 'JSS407', NULL, 0.00);
 
 -- Set AUTO_INCREMENT
 ALTER TABLE `bank_customers` AUTO_INCREMENT = 42;

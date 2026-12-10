@@ -123,8 +123,8 @@ CREATE TABLE `employee` (
 
 INSERT INTO `employee` (`employee_id`, `first_name`, `last_name`, `middle_name`, `gender`, `birth_date`, `contact_number`, `email`, `address`, `hire_date`, `department_id`, `position_id`, `contract_id`, `employment_status`) VALUES
 (1, 'Admin', 'User', '', 'Male', '1990-01-01', '09171234567', 'admin@hris.com', 'Admin Office', '2025-10-26', 1, 1, NULL, 'Active'),
-(6, 'tite', 'tite', 'tite', 'Male', '2025-10-01', '432423', 'flores.augosteras.gapasin@gmail.com', 'tite ko malaki', '2025-10-30', 4, 2, NULL, 'Inactive'),
-(7, 'Justin', 'Rivera', 'S.', 'Male', '2005-11-13', '09996830717', 'rivera.justin.santilla@gmail.com', 'Katipunan Ext.', '2025-10-26', 1, 1, NULL, 'Active');
+(6, 'tite', 'tite', 'tite', 'Male', '2025-10-01', '432423', 'client.one@example.com', 'tite ko malaki', '2025-10-30', 4, 2, NULL, 'Inactive'),
+(7, 'Demo', 'Employee', 'D.', 'Male', '2005-11-13', '09170000002', 'demo.employee@example.com', 'Sample Street', '2025-10-26', 1, 1, NULL, 'Active');
 
 -- --------------------------------------------------------
 
@@ -370,7 +370,7 @@ INSERT INTO `system_logs` (`log_id`, `log_level`, `log_type`, `user_id`, `employ
 (36, 'DEBUG', 'PAGE', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'Dashboard accessed', 'User: admin', NULL, '2025-10-26 14:12:18'),
 (37, 'INFO', 'AUTH', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'User logged out', 'Username: admin, IP: ::1', NULL, '2025-10-26 14:12:48'),
 (38, 'DEBUG', 'PAGE', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'Dashboard accessed', 'User: admin', NULL, '2025-10-26 14:25:02'),
-(39, 'INFO', 'EMPLOYEE', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'Employee added', 'Name: Justin Rivera', '{\"department_id\":\"1\",\"position_id\":\"1\"}', '2025-10-26 14:30:38'),
+(39, 'INFO', 'EMPLOYEE', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'Employee added', 'Name: Demo Employee', '{\"department_id\":\"1\",\"position_id\":\"1\"}', '2025-10-26 14:30:38'),
 (40, 'INFO', 'AUTH', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'User logged out', 'Username: admin, IP: ::1', NULL, '2025-10-26 14:30:43'),
 (41, 'DEBUG', 'PAGE', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'Dashboard accessed', 'User: admin', NULL, '2025-10-26 14:32:06'),
 (42, 'INFO', 'AUTH', 1, 1, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0', 'User logged out', 'Username: admin, IP: ::1', NULL, '2025-10-26 14:32:13'),

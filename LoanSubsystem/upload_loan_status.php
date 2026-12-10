@@ -333,8 +333,8 @@ function sendLoanEmail($email, $name, $loan_id, $loan_type, $loan_amount, $month
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
-        $mail->Username = 'evrgrn.64@gmail.com';
-        $mail->Password = 'dourhhbymvjejuct';
+        $mail->Username = getenv('EVERGREEN_SMTP_USER') ?: '';
+        $mail->Password = getenv('EVERGREEN_SMTP_PASSWORD') ?: '';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
         
@@ -347,7 +347,7 @@ function sendLoanEmail($email, $name, $loan_id, $loan_type, $loan_amount, $month
         );
         $mail->Timeout = 30;
         
-        $mail->setFrom('evrgrn.64@gmail.com', 'Evergreen Banking');
+        $mail->setFrom(getenv('EVERGREEN_SMTP_USER') ?: 'no-reply@evergreen.example', 'Evergreen Banking');
         $mail->addAddress($email, $name);
         
         switch ($email_type) {

@@ -374,7 +374,7 @@ INSERT INTO `bank_customers` (`customer_id`, `last_name`, `first_name`, `middle_
 (3, 'Cruz', 'Jose', 'Ramos', 'jose.cruz@email.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', '2025-09-27 19:46:01', 2, NULL, 0.00, NULL),
 (4, 'Lopez', 'Anna', NULL, 'anna.lopez@email.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', '2025-10-12 19:46:01', 2, NULL, 0.00, NULL),
 (5, 'Garcia', 'Roberto', 'Fernandez', 'roberto.garcia@email.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', '2025-10-27 19:46:01', 3, NULL, 0.00, NULL),
-(6, 'Nova', 'Mark Adrian', 'Orsolon', 'nova.markadrian.orsolon@gmail.com', '$2y$10$narSa2m2U2xsFJ7oeXGYz.KHyNfNEV0yJdjn0waigA/mfDrcVuRAO', '2025-11-27 19:22:23', NULL, NULL, 0.00, NULL);
+(6, 'Nova', 'Mark Adrian', 'Ramos', 'client.seven@example.com', '$2y$10$narSa2m2U2xsFJ7oeXGYz.KHyNfNEV0yJdjn0waigA/mfDrcVuRAO', '2025-11-27 19:22:23', NULL, NULL, 0.00, NULL);
 
 -- --------------------------------------------------------
 
@@ -50948,7 +50948,7 @@ INSERT INTO `emails` (`email_id`, `customer_id`, `email`, `is_primary`, `created
 (3, 3, 'jose.cruz@email.com', 1, '2025-10-02 19:46:01'),
 (4, 4, 'anna.lopez@email.com', 1, '2025-10-17 19:46:01'),
 (5, 5, 'roberto.garcia@email.com', 1, '2025-11-01 19:46:01'),
-(6, 6, 'nova.markadrian.orsolon@gmail.com', 1, '2025-11-27 19:22:23');
+(6, 6, 'client.seven@example.com', 1, '2025-11-27 19:22:23');
 
 -- --------------------------------------------------------
 

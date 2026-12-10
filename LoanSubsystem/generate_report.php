@@ -19,8 +19,8 @@ $report_type = $_GET['type'];
 // Mock admin data
 $mockAdmins = [
     [
-        'full_name' => 'Jerome Malunes',
-        'email' => 'jeromemalunes@gmail.com',
+        'full_name' => 'Demo Officer',
+        'email' => 'loan.officer@example.com',
         'password' => password_hash('admin123', PASSWORD_DEFAULT),
         'role' => 'admin',
         'loan_officer_id' => 'LO-0123'

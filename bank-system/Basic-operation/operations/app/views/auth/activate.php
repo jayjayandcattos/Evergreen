@@ -80,13 +80,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['verify_account'])) {
                 $mail->isSMTP();
                 $mail->Host       = 'smtp.gmail.com';
                 $mail->SMTPAuth   = true;
-                $mail->Username   = 'evrgrn.64@gmail.com';
-                $mail->Password   = 'dourhhbymvjejuct';
+                $mail->Username   = getenv('EVERGREEN_SMTP_USER') ?: '';
+                $mail->Password   = getenv('EVERGREEN_SMTP_PASSWORD') ?: '';
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port       = 587;
                 
                 // Recipients
-                $mail->setFrom('evrgrn.64@gmail.com', 'Evergreen Banking');
+                $mail->setFrom(getenv('EVERGREEN_SMTP_USER') ?: 'no-reply@evergreen.example', 'Evergreen Banking');
                 $mail->addAddress($email, $result->first_name);
                 
                 // Content

@@ -130,7 +130,7 @@ CREATE TABLE `employee` (
 
 INSERT INTO `employee` (`employee_id`, `first_name`, `last_name`, `middle_name`, `gender`, `birth_date`, `contact_number`, `email`, `address`, `hire_date`, `department_id`, `position_id`, `contract_id`, `employment_status`) VALUES
 (1, 'Admin', 'User', '', 'Male', '1990-01-01', '09171234567', 'admin@hris.com', 'Admin Office', '2025-10-26', 1, 1, NULL, 'Active'),
-(6, 'tite', 'tite', 'tite', 'Male', '2025-10-01', '432423', 'flores.augosteras.gapasin@gmail.com', 'tite ko malaki', '2025-10-30', 4, 2, NULL, 'Inactive');
+(6, 'tite', 'tite', 'tite', 'Male', '2025-10-01', '432423', 'client.one@example.com', 'tite ko malaki', '2025-10-30', 4, 2, NULL, 'Inactive');
 
 -- --------------------------------------------------------
 

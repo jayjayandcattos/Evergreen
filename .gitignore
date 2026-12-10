@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------------
+# Local backups (may contain unsanitized personal data - never commit)
+# ---------------------------------------------------------------------------
+.local-backup/
+
+# ---------------------------------------------------------------------------
+# Third-party dependencies (install with composer / npm)
+# ---------------------------------------------------------------------------
+node_modules/
+vendor/
+**/node_modules/
+**/vendor/
+
+# ---------------------------------------------------------------------------
+# Runtime uploads - user-submitted documents and ID scans live here.
+# The application recreates this folder on first upload.
+# ---------------------------------------------------------------------------
+LoanSubsystem/uploads/*
+!LoanSubsystem/uploads/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Secrets / local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+config.local.php
+database.local.php
+*.local.php
+ngrok.local.yml
+
+# ---------------------------------------------------------------------------
+# Editor / OS noise
+# ---------------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
